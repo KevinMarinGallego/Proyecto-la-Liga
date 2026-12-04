@@ -1,7 +1,7 @@
 # Informe técnico: diagnóstico de calidad de datos, La Liga
 
 **Autor:** Kevin
-**Actividad:** GA1-220501094-01-AA1-EV06 – Diagnosticar la calidad de datos: preparación, exploración y documentación
+**Actividad:** GA1-220501094-01-AA1-EV07 – Diagnosticar la calidad de datos: preparación, exploración y documentación
 **Notebook asociado:** `notebooks/diagnostico_calidad.ipynb`
 
 ---
